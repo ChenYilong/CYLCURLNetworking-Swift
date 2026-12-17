@@ -2,7 +2,7 @@
 
 This repository is a **source mirror** of [ChenYilong/CYLCURLNetworking](https://github.com/ChenYilong/CYLCURLNetworking), made for Swift Package Manager and for the agent skill. It holds `Package.swift`, the iOS sources in `ios/Sources`, their tests, the prebuilt Cronet in `Binaries/ios`, the `LICENSE`, and the agent skill (`skills/`, `.claude-plugin/`). Do not edit it: every file is replaced when the mirror is synced (`scripts/sync-spm-mirror.sh` in the source repository). Issues and pull requests belong to the source repository.
 
-This copy: branch `chore/owner-tasks-4`, source commit `3feb2dfc9d86c2d9504c07793abac017a3f078f8`.
+This copy: branch `chore/owner-tasks-4`, source commit `efd1edb9608e435f758946fb90ee1aa910bcb819`.
 
 ## Add the package (iOS 15+, Swift tools 6.1+)
 
